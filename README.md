@@ -166,18 +166,7 @@ With full-resolution export, `segpc_fullres_exports_<timestamp>.zip` holds one z
 
 Official-style mIoU on the 200 validation images (seed 1): proposed model 0.784 (512 and 768 px); Mask R-CNN 0.873 (768 px).
 
----
 
-## Citation
-```bibtex
-@article{paper1,
-  title   = {Foundation-Model Feature Fusion for Camera-Robust Plasma-Cell Segmentation in Multiple Myeloma Microscopy: A Controlled Study on {SegPC-2021}},
-  author  = {[Authors]},
-  journal = {[Journal]},
-  year    = {[Year]}
-}
-```
 Please also cite the dataset: Gupta et al., *SegPC-2021: A challenge & dataset on segmentation of Multiple Myeloma plasma cells from microscopic images*, Medical Image Analysis 83:102677, 2023.
 
 ## Licence
-*[Choose a licence for the code, e.g. MIT. SegPC-2021 keeps its own terms of use on IEEE DataPort.]*
